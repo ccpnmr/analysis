@@ -64,7 +64,7 @@ GMR_31P     =  17.235
 
 
 ## https://en.wikipedia.org/wiki/Gyromagnetic_ratio
-REDUCED_PLANK = 1.05457162853e-34
+REDUCED_PLANK = 1.054571628e-34
 GAMMA_H = 42.576 * 1e6 * 2 * pi             # Hz/T
 GAMMA_N = -4.3156 * 1e6 * 2 * pi            # Hz/T
 GAMMA_C =  6.728 * 1e7                          # Hz/T
